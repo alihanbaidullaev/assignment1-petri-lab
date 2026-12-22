@@ -8,7 +8,7 @@ public class Microbe {
     private int generation;
     private boolean alive;
 
-    // Constructor
+
     public Microbe(String name, String species, int energy, double size) {
 
         if (name == null || name.isBlank()) {
@@ -39,12 +39,10 @@ public class Microbe {
         this.alive = true;
     }
 
-    // Second constructor
+    
     public Microbe(String name, String species) {
         this(name, species, 50, 1.0);
-    }
-
-    // Getters
+    
     public String getName() {
         return name;
     }
@@ -69,7 +67,7 @@ public class Microbe {
         return alive;
     }
 
-    // Setters
+
     public boolean setName(String name) {
 
         if (name == null || name.isBlank()) {
@@ -90,7 +88,6 @@ public class Microbe {
         return true;
     }
 
-    // Eat
     public boolean eat(int food) {
 
         if (!alive || food <= 0) {
@@ -106,12 +103,11 @@ public class Microbe {
         return true;
     }
 
-    // Metabolism
+
     public int metabolism() {
         return (int) Math.ceil(size * 3);
     }
 
-    // Live
     public void live() {
 
         if (!alive) {
@@ -126,12 +122,12 @@ public class Microbe {
         }
     }
 
-    // Check division
+    
     public boolean canDivide() {
         return alive && energy >= 80;
     }
 
-    // Divide
+    
     public Microbe divide() {
 
         if (!canDivide()) {
@@ -152,7 +148,7 @@ public class Microbe {
         return daughter;
     }
 
-    // ToString
+    
     @Override
     public String toString() {
 
