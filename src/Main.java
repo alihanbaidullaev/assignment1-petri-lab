@@ -11,7 +11,7 @@ public class Main {
         dish.add(new Microbe("Erassyl", "E.coli", 40, 2.0));
         dish.add(new Microbe("Nurtaza", "Salmonella", 20, 4.0)); 
         dish.add(new Microbe("Molodoy", "Salmonella", 75, 1.0));
-        dish.add(new Microbe("Solo",))
+        dish.add(new Microbe("Solo", "Salmonella", 50, 1.0))
         System.out.println("Initial state:");
         dish.printReport();
 
