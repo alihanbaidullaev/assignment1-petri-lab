@@ -39,7 +39,16 @@ public class Microbe {
         this.alive = true;
     }
 
-    
+    public Microbe(String name) {
+        this(name, species, 50, 1.0)
+    }
+    public String getName() {
+        return name;
+    }
+    public String getSpecies() {
+        return species;
+    }
+
     public Microbe(String name, String species) {
         this(name, species, 50, 1.0);
     
